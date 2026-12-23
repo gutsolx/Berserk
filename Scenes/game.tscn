@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://biwiabg8trhuv"]
+
+[ext_resource type="PackedScene" uid="uid://7mgrw60wvare" path="res://Scenes/player___guts.tscn" id="1_ebmjs"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_wrm1d"]
+
+[node name="Game" type="Node2D" unique_id=599884885]
+
+[node name="Player - Guts" parent="." unique_id=1598372869 instance=ExtResource("1_ebmjs")]
+position = Vector2(589, 330)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1526245415]
+position = Vector2(593, 330)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1835029766]
+position = Vector2(593, 350)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=530668342]
+shape = SubResource("WorldBoundaryShape2D_wrm1d")
